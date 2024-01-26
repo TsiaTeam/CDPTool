@@ -1,0 +1,6 @@
+1. 开启chrome Protocol Monitor 
+
+2、 打开chrome cdp ，并设置可以跨域
+ /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=2333 "--remote-allow-origins=*" 
+3、 找到明文传入位置，下断点，走到断点
+4、运行脚本，获取加解密内容
