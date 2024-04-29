@@ -44,17 +44,17 @@
   .\chrome.exe  --disable-web-security --user-data-dir="C:\MyChromeDevUserData" --remote-debugging-port=2333 --remote-allow-origins=*
   ```
 
-![image-20240429120345875](.\README.assets\image-20240429120345875.png)
+![image-20240429120345875](README.assets\image-20240429120345875.png)
 
 - 在弹出的chrome中，开启Chrome Protocol Monitor
 
-  ![image-20240429120406021](.\README.assets\image-20240429120406021.png)
+  ![image-20240429120406021](README.assets\image-20240429120406021.png)
 
 - 找到明文传入位置，下断点，运行到断点
 
-  ![image-20240429120632057](.\README.assets\image-20240429120632057.png)
+  ![image-20240429120632057](README.assets\image-20240429120632057.png)
 
 - 运行脚本，即可直接调用前端的加解密函数（如果需要传入json字符串，因powershell对双引号的转义解析问题，请使用cmd，如果cmd中有解析问题请使用powershell）
 
-![image-20240429122001088](.\README.assets\image-20240429122001088.png)
+![image-20240429122001088](README.assets\image-20240429122001088.png)
 
