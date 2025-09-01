@@ -4,6 +4,15 @@
 
 > 脚本可能存在些bug，有bug请反馈
 
+## 更新20250901
+版本 139.0.7258.155 内存格式变化，需要更改新的启动方式、脚本获取数据方式
+
+- 打开chrome cdp ，并设置可以跨域，同时设置浏览器操作目录
+```
+Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=2333 "--remote-allow-origins=*" --user-data-dir="/Users/xrd/tools/cdp/cdptemp"
+```
+- 脚本已更新
+
 ## 思路
 
 核心思路是通过开启chrome的debugger，通过脚本连接chrome的cdp，获取断点处浏览器内存中的数据，进行操作
