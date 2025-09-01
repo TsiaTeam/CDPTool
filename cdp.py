@@ -38,8 +38,8 @@ def getResult(callFrameId, expression):
         }
     }
     rsp = exeCdp(conn, command)
-    print(rsp)
     conn.close()
+    return rsp
 
 
 def exeCdp(conn: websocket, command: dict):
@@ -50,7 +50,10 @@ def main():
     expression = sys.argv[1]
     print(expression)
     callFrameId = getCallFrameId()
-    getResult(callFrameId, expression)
+    result = getResult(callFrameId, expression)['result']['result']['preview']['properties']
+    for i in result:
+        if i['name'] == 'message':
+            print(i['value'])
 
 if __name__ == '__main__':
     main()
